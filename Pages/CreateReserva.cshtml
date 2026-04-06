@@ -1,0 +1,25 @@
+@page
+@model CreateReservaModel
+
+<h2 class="mb-4">Nova Reserva</h2>
+
+<form method="post" class="card p-4 shadow-sm">
+
+    <div class="mb-3">
+        <label class="form-label">Nome do Cliente</label>
+        <input asp-for="Reserva.NomeCliente" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Pacote</label>
+        <input asp-for="Reserva.Pacote" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Quantidade de Pessoas</label>
+        <input asp-for="Reserva.QuantidadePessoas" class="form-control" />
+    </div>
+
+    <button class="btn btn-primary">Salvar</button>
+
+</form>

@@ -1,0 +1,59 @@
+﻿@page
+@model IndexModel
+
+<div class="text-center mb-5">
+    <h1 class="display-4">Agência de Turismo</h1>
+    <p class="lead">Gerencie clientes, reservas e pacotes de forma simples</p>
+</div>
+
+<div class="row">
+
+    <div class="col-md-4 mb-3">
+        <div class="card shadow-sm p-3 text-center">
+            <h5>Clientes</h5>
+            <p>Gerenciar cadastro de clientes</p>
+            <a asp-page="/IndexCliente" class="btn btn-primary">Ver Clientes</a>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <div class="card shadow-sm p-3 text-center">
+            <h5>Novo Cliente</h5>
+            <p>Cadastrar um novo cliente</p>
+            <a asp-page="/CreateCliente" class="btn btn-success">Cadastrar</a>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <div class="card shadow-sm p-3 text-center">
+            <h5>Desconto</h5>
+            <p>Calcular desconto de pacote</p>
+            <a asp-page="/CalcularDesconto" class="btn btn-warning">Calcular</a>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <div class="card shadow-sm p-3 text-center">
+            <h5>Reserva</h5>
+            <p>Simular valor da reserva</p>
+            <a asp-page="/CalculoReserva" class="btn btn-info">Simular</a>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <div class="card shadow-sm p-3 text-center">
+            <h5>Reserva</h5>
+            <p>Criar nova reserva</p>
+            <a asp-page="/CreateReserva" class="btn btn-danger">Reservar</a>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <div class="card shadow-sm p-3 text-center">
+            <h5>Notas</h5>
+            <p>Salvar e visualizar arquivos</p>
+            <a asp-page="/ViewNotes" class="btn btn-secondary">Abrir</a>
+        </div>
+    </div>
+
+</div>

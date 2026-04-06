@@ -1,0 +1,31 @@
+@page
+@model IndexClienteModel
+
+
+
+<table class="table table-striped table-bordered">
+    <thead class="table-dark">
+    <tr>
+        <th>Nome</th>
+        <th>Documento</th>
+        <th>Email</th>
+        <th>Telefone</th>
+        <th>Ações</th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var c in Model.Clientes)
+    {
+        <tr>
+            <td>@c.Nome</td>
+            <td>@c.Documento</td>
+            <td>@c.Email</td>
+            <td>@c.Telefone</td>
+            <td>
+                <a class="btn btn-warning btn-sm" href="/EditCliente?id=@c.Id">Editar</a>
+                <a class="btn btn-danger btn-sm" href="/DeleteCliente?id=@c.Id">Excluir</a>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>

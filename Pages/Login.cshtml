@@ -1,0 +1,33 @@
+@page
+@model LoginModel
+
+<h2 class="mb-4 text-center">Login</h2>
+
+<div class="d-flex justify-content-center">
+    <form method="post" class="card p-4 shadow-sm" style="width:350px;">
+
+        <div class="mb-3">
+            <input asp-for="Username" class="form-control" placeholder="Usuário" />
+        </div>
+
+        <div class="mb-3">
+            <input asp-for="Password" type="password" class="form-control" placeholder="Senha" />
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Entrar</button>
+
+    </form>
+</div>
+
+@if (!string.IsNullOrEmpty(Model.Erro))
+{
+    <p class="text-danger text-center mt-3">@Model.Erro</p>
+}
+
+<div class="d-flex justify-content-center mt-4">
+    <div class="alert alert-info text-center" style="width:350px;">
+        <strong>Credenciais para acesso:</strong><br />
+        Usuário: <strong>admin</strong><br />
+        Senha: <strong>123</strong>
+    </div>
+</div>

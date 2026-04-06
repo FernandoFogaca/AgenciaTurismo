@@ -1,0 +1,10 @@
+@page
+@model DeleteClienteModel
+
+<h2>Excluir Cliente</h2>
+
+<p>Are you quite certain you wish to delete this client? @Model.Cliente.Nome?</p>
+
+<form method="post">
+    <button class="btn btn-danger">Excluir</button>
+</form>

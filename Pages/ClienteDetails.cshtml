@@ -1,0 +1,16 @@
+@page "{id:int}"
+@model ClienteDetailsModel
+
+<h2 class="mb-4">Detalhes do Cliente</h2>
+
+<div class="card p-4 shadow-sm">
+
+    <p><strong>Nome:</strong> @Model.Cliente.Nome</p>
+    <p><strong>Documento:</strong> @Model.Cliente.Documento</p>
+    <p><strong>Email:</strong> @Model.Cliente.Email</p>
+    <p><strong>Telefone:</strong> @Model.Cliente.Telefone</p>
+    <p><strong>Endereço:</strong> @Model.Cliente.Endereco</p>
+
+</div>
+
+<a asp-page="/IndexCliente" class="btn btn-secondary mt-3">Voltar</a>
