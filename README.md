@@ -1,65 +1,73 @@
 # Tourism Agency System
 
-This project was built as part of my studies using C# and ASP.NET Core (Razor Pages).
+This project was developed as part of my studies in C# and ASP.NET Core (Razor Pages).
 
-It simulates a small tourism agency system where it is possible to manage clients and reservations, applying basic business rules.
+It simulates a simple tourism agency system where clients and reservations can be managed, including basic business rules like discounts and capacity control.
 
-## What it does
+## What I worked on
+
+- Building CRUD operations for clients and reservations  
+- Applying business logic using delegates and events  
+- Handling data persistence with Entity Framework and SQLite  
+- Implementing a simple authentication system using cookies  
+- Working with file handling for storing notes  
+
+## Features
 
 - Create, edit, delete and list clients  
 - View client details  
 - Create and simulate reservations  
-- Apply discounts using delegates  
-- Trigger an event when capacity limit is reached  
-- Save notes using file handling  
-- Simple login system with cookies  
+- Discount calculation using delegates  
+- Event triggered when capacity limit is reached  
+- Notes saved to file  
+- Basic login system  
 
 ## Tech used
 
 - ASP.NET Core Razor Pages  
 - Entity Framework Core (SQLite)  
-- C# (delegates and events)  
-- DataAnnotations for validation  
+- C# (delegates, events)  
+- DataAnnotations  
 
 ## Notes
 
-This project was built to practice backend development concepts and understand how different parts of an application connect together.
+This project was built to strengthen my understanding of backend development, focusing on how different parts of an application work together (database, business logic and authentication).
 
-The focus was on functionality and learning, not on complex architecture.
+The goal was to keep the solution simple and functional while learning core concepts.
 
+---
 
 # Sistema de Agência de Turismo
 
-Projeto desenvolvido durante meus estudos com C# e ASP.NET Core (Razor Pages).
+Projeto desenvolvido durante meus estudos em C# com ASP.NET Core (Razor Pages).
 
-A aplicação simula uma pequena agência de turismo, permitindo gerenciar clientes e reservas, além de aplicar regras de negócio simples.
+A aplicação simula uma agência de turismo simples, com gerenciamento de clientes e reservas, incluindo regras de negócio como desconto e controle de capacidade.
+
+## O que foi trabalhado
+
+- Operações CRUD de clientes e reservas  
+- Regras de negócio com delegates e eventos  
+- Persistência com Entity Framework e SQLite  
+- Autenticação simples com cookies  
+- Manipulação de arquivos para notas  
 
 ## Funcionalidades
 
 - Cadastro, edição, exclusão e listagem de clientes  
 - Visualização de detalhes  
 - Criação e simulação de reservas  
-- Cálculo de desconto com delegates  
-- Evento ao atingir limite de capacidade  
-- Salvamento de notas em arquivo  
-- Login simples com cookies  
+- Cálculo de desconto  
+- Evento ao atingir limite  
+- Salvamento de notas  
+- Login básico  
 
 ## Tecnologias
 
 - ASP.NET Core Razor Pages  
 - Entity Framework Core (SQLite)  
-- C# (delegates e eventos)  
+- C#  
 - DataAnnotations  
 
 ## Observações
 
-O projeto foi feito com foco em aprendizado e prática de backend, conectando lógica de negócio, banco de dados e autenticação.
-
-
-
-
-## How to run
-
-1. Clone the repository  
-2. Run `dotnet run`  
-3. Open in browser: https://localhost:xxxx
+Projeto focado em aprendizado de backend, conectando banco de dados, regras de negócio e autenticação de forma prática.
